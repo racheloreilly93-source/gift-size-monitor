@@ -9,9 +9,9 @@ import requests
 STATE_FILE = Path("state.json")
 
 ITEMS = {
-    "45720682430599": {
+    "45720682365063": {
         "name": "Dairy Boy Garden Bed Sleep Set (Tomato in Blue Pinstripe)",
-        "size": "L",
+        "size": "S",
         "url": "https://dairyboy.com/products/garden-bed-sleep-set-tomato-in-blue-pinstripe",
     },
     "46255993225351": {
